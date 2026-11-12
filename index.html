@@ -44,7 +44,7 @@
     ];
     const activeSeries = new Set();
     // series toggled on when the page first opens - add or remove names to change the default
-    const DEFAULT_SERIES = ['Dragon Ball Z', 'Dragon Ball Super'];
+    const DEFAULT_SERIES = ['Dragon Ball Z', 'Dragon Ball Super', 'Dragon Ball GT', 'Original Dragon Ball', 'Dragon Ball Movies', 'Dragon Ball Daima'];
 
     function createSeriesFilterMenu() {
         const menu = document.getElementById('series-filter-menu');
@@ -84,7 +84,7 @@
 
         container.innerHTML = dataToShow.map(char => `
             <div class="character-card" style="border:3px solid ${char.border};">
-                <span class="powerlevel">${char.powerlevel}</span>
+                <span class="powerlevel" style="color:${char.powerlevelColor || 'inherit'};">${char.powerlevel}</span>
                 <img src="${char.image}" style="border:3px solid ${char.border};">
                 <h2>${char.name}</h2>
                 <p>${char.form}</p>
