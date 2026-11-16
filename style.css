@@ -128,6 +128,14 @@ body {
     transform: translateX(24px);
 }
 
+/* anime/manga switch pinned to the top right of the index page */
+#source-switch {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    margin: 0;
+}
+
 .filter-btn {
     padding: 10px 20px;
     margin: 5px;

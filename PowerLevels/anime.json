@@ -1,6 +1,6 @@
 [
   {
-    "powerlevel": "1 Quindecillion",
+    "powerlevel": "1 Quattuordecillion",
     "name": "Frieza",
     "image": "https://static.wikia.nocookie.net/dragonball/images/e/ea/Black_Frieza_defeats_Goku_%26_Vegeta_%28manga%29.png/revision/latest/scale-to-width-down/985?cb=20230601205318",
     "form": "Black Form",
@@ -8,7 +8,7 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "160 Quattuordecillion",
+    "powerlevel": "100 Tredecillion",
     "name": "Gas",
     "image": "https://static.wikia.nocookie.net/dragonball/images/7/77/Aged_Gas_bulks_up_to_further_empower_himself_%28manga%29.png/revision/latest/scale-to-width-down/985?cb=20230603212736",
     "form": "Inner Nature Unleashed",
@@ -16,90 +16,10 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "120 Quattuordecillion",
+    "powerlevel": "90 Tredecillion",
     "name": "Goku",
     "image": "https://static.wikia.nocookie.net/dragonball/images/a/a9/Ultra_Instinct_Giant2.png/revision/latest?cb=20230602112751",
     "form": "Mastered Ultra Instinct Avatar",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "96 Quattuordecillion",
-    "name": "Gas",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/f/ff/DBS_85_08.png/revision/latest/scale-to-width-down/732?cb=20230604200216",
-    "form": "Aged Form",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "60 Quattuordecillion",
-    "name": "Goku",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUBe7qTxfN43Hf5SnRb7ms1DcEtSMRhwpo5Q&s",
-    "form": "Mastered Ultra Instinct",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "60 Quattuordecillion",
-    "name": "Gohan",
-    "image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2022/08/gohan-beast-super-hero.png",
-    "form": "Beast Form",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "36 Quattuordecillion",
-    "name": "Goku",
-    "image": "https://i.pinimg.com/736x/d8/f8/69/d8f869cd38be8d98e4555fd1a3c62a37.jpg",
-    "form": "True Ultra Instinct",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "32 Quattuordecillion",
-    "name": "Gas",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRND-jmJ29qS6dE5Pug_2-KL4VF6vwseEqQ5Q&s",
-    "form": "Awakened Form",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "20 Quattuordecillion",
-    "name": "Granolah",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/e/e6/Granolah_with_dual_Evolved_Eyes_%28manga%29.png/revision/latest/scale-to-width-down/250?cb=20220908202130",
-    "form": "Evolved Right Eye",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "16 Quattuordecillion",
-    "name": "Gas",
-    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/gas-from-dragon-ball-super.jpg?q=49&fit=crop&w=825&dpr=2",
-    "form": "Base",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "12 Quattuordecillion",
-    "name": "Vegeta",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2sjcuJ4PBl-uS48ZWxwvM_ev62aLxhavk3A&s",
-    "form": "Ultra Ego",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "12 Quattuordecillion",
-    "name": "Goku",
-    "image": "https://i.pinimg.com/736x/be/79/e4/be79e467bcec22c1f383ddcc4fc40d0c.jpg",
-    "form": "Mastered Ultra Instinct",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "10 Quattuordecillion ",
-    "name": "Granolah",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/0/0b/Granolah_charging_his_Finger_Beam_%28manga%29.png/revision/latest/scale-to-width-down/340?cb=20220320102852",
-    "form": "Base",
     "info": "Granolah Saga",
     "border": "#7982EA"
   },
@@ -120,11 +40,83 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "15 Tredecillion",
-    "name": "Gogeta",
-    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/12/ultimate-kamehameha-gogeta.jpg?q=49&fit=contain&w=1649&h=900&dpr=2",
-    "form": "Super Saiyan Blue",
-    "info": "Broly Movie",
+    "powerlevel": "50 Tredecillion",
+    "name": "Gas",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/f/ff/DBS_85_08.png/revision/latest/scale-to-width-down/732?cb=20230604200216",
+    "form": "Aged Form",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "27 Tredecillion",
+    "name": "Goku",
+    "image": "https://i.pinimg.com/736x/d8/f8/69/d8f869cd38be8d98e4555fd1a3c62a37.jpg",
+    "form": "True Ultra Instinct",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "20 Tredecillion",
+    "name": "Gas",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRND-jmJ29qS6dE5Pug_2-KL4VF6vwseEqQ5Q&s",
+    "form": "Awakened Form",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "16 Tredecillion",
+    "name": "Granolah",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/e/e6/Granolah_with_dual_Evolved_Eyes_%28manga%29.png/revision/latest/scale-to-width-down/250?cb=20220908202130",
+    "form": "Evolved Right Eye",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "12 Tredecillion",
+    "name": "Goku",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUBe7qTxfN43Hf5SnRb7ms1DcEtSMRhwpo5Q&s",
+    "form": "Mastered Ultra Instinct",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "12 Tredecillion",
+    "name": "Gohan",
+    "image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2022/08/gohan-beast-super-hero.png",
+    "form": "Beast Form",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "10 Tredecillion",
+    "name": "Gas",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/gas-from-dragon-ball-super.jpg?q=49&fit=crop&w=825&dpr=2",
+    "form": "Base",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "9 Tredecillion",
+    "name": "Vegeta",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2sjcuJ4PBl-uS48ZWxwvM_ev62aLxhavk3A&s",
+    "form": "Ultra Ego",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "9 Tredecillion",
+    "name": "Goku",
+    "image": "https://i.pinimg.com/736x/be/79/e4/be79e467bcec22c1f383ddcc4fc40d0c.jpg",
+    "form": "Mastered Ultra Instinct",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "8 Tredecillion ",
+    "name": "Granolah",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/0/0b/Granolah_charging_his_Finger_Beam_%28manga%29.png/revision/latest/scale-to-width-down/340?cb=20220320102852",
+    "form": "Base",
+    "info": "Granolah Saga",
     "border": "#7982EA"
   },
   {
@@ -176,7 +168,7 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "320 Duodecillion",
+    "powerlevel": "24 Undecillion",
     "name": "Vegeta",
     "image": "https://i.redd.it/tr4u9bs643gd1.jpeg",
     "form": "Super Saiyan Blue Evolved",
@@ -184,75 +176,11 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "200 Duodecillion",
-    "name": "Broly",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-YGX2HbD3Z1D5YrLiZ6yTOicuSDL-zbncg&s",
-    "form": "Legendary Super Saiyan",
-    "info": "Broly Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "120 Duodecillion",
-    "name": "Cell Max",
-    "image": "https://i.redd.it/qmvjb0cd5a1b1.jpg",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "100 Duodecillion",
-    "name": "Vegeta",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/f/fb/DBS_66_06.png/revision/latest/scale-to-width-down/732?cb=20220322141544",
-    "form": "Super Saiyan Blue Evolved",
-    "info": "Galactic Patrol Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "90 Duodecillion",
-    "name": "Piccolo",
-    "image": "https://static.wikia.nocookie.net/dragonuniverse/images/0/0c/Orange_Piccolo.png/revision/latest?cb=20250124141057",
-    "form": "Orange Form",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "16 Duodecillion",
-    "name": "Goku",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLdaNsxaSrIk949-HOsVD0cpSct6t_2gJRCQ&s",
+    "powerlevel": "20 Undecillion",
+    "name": "Gogeta",
+    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/12/ultimate-kamehameha-gogeta.jpg?q=49&fit=contain&w=1649&h=900&dpr=2",
     "form": "Super Saiyan Blue",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "60 Undecillion",
-    "name": "Gohan",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/0/08/Super_Hero_-_Ultimate_Gohan.png/revision/latest/scale-to-width-down/985?cb=20240527052024",
-    "form": "Ultimate Form",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "60 Undecillion",
-    "name": "Gamma 1",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/1/15/DBS_SH_Gamma_1.png/revision/latest/scale-to-width-down/732?cb=20220817225001",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "60 Undecillion",
-    "name": "Gamma 2",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/e/e2/DBS_SH_Gamma_2_Final_Act.png/revision/latest?cb=20220817225020",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "30 Undecillion",
-    "name": "Piccolo",
-    "image": "https://preview.redd.it/name-piccolos-new-form-wrong-answers-only-v0-bx9n0wscf0291.jpg?auto=webp&s=594ffe2cc8d9b86680fec5f69912c1a9809bd563",
-    "form": "Potential Unlocked",
-    "info": "Superhero Movie",
+    "info": "Broly Movie",
     "border": "#7982EA"
   },
   {
@@ -261,14 +189,6 @@
     "image": "https://static.wikia.nocookie.net/dragonball/images/8/88/SSR3.jpg/revision/latest?cb=20161227131836",
     "form": "Super Saiyan Rage",
     "info": "Future Trunks Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "19 Undecillion",
-    "name": "Gogeta",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/8/80/Supersmirk.png/revision/latest/scale-to-width-down/985?cb=20240922192911",
-    "form": "Super Saiyan",
-    "info": "Broly Movie",
     "border": "#7982EA"
   },
   {
@@ -288,27 +208,11 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "400 Decillion",
-    "name": "Broly",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/2/27/SSBroly1.5.png/revision/latest/scale-to-width-down/985?cb=20181129230243",
-    "form": "Super Saiyan",
-    "info": "Broly Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "375 Decillion",
-    "name": "Gogeta",
-    "image": "https://preview.redd.it/its-funny-how-it-took-23-years-old-for-us-to-see-base-gogeta-v0-e4umxbv8h3fb1.png?width=1080&crop=smart&auto=webp&s=f97106d14bda4fd725c887e8c544f2aff02d4c15",
-    "form": "Base",
-    "info": "Broly Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "120 Decillion",
-    "name": "Gohan",
-    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/12/Dragon-Ball-Super-Jump-Festa.jpg",
-    "form": "Base",
-    "info": "Superhero Movie",
+    "powerlevel": "1.2 Undecillion",
+    "name": "Goku",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLdaNsxaSrIk949-HOsVD0cpSct6t_2gJRCQ&s",
+    "form": "Super Saiyan Blue",
+    "info": "Granolah Saga",
     "border": "#7982EA"
   },
   {
@@ -325,6 +229,30 @@
     "image": "https://preview.redd.it/could-jiren-have-defeated-moro-if-they-were-to-fight-v0-yzavgigmxcwf1.jpg?width=739&format=pjpg&auto=webp&s=b4065b4b913bfab8579cebc1b998942440bfd253",
     "form": "Super Full Power",
     "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "50 Decillion",
+    "name": "Broly",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-YGX2HbD3Z1D5YrLiZ6yTOicuSDL-zbncg&s",
+    "form": "Legendary Super Saiyan",
+    "info": "Broly Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "40 Decillion",
+    "name": "Cell Max",
+    "image": "https://i.redd.it/qmvjb0cd5a1b1.jpg",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "20 Decillion",
+    "name": "Piccolo",
+    "image": "https://static.wikia.nocookie.net/dragonuniverse/images/0/0c/Orange_Piccolo.png/revision/latest?cb=20250124141057",
+    "form": "Orange Form",
+    "info": "Superhero Movie",
     "border": "#7982EA"
   },
   {
@@ -352,14 +280,6 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "6 Decillion",
-    "name": "Piccolo",
-    "image": "https://i.ytimg.com/vi/025H4dKedV8/maxresdefault.jpg",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
     "powerlevel": "5 Decillion",
     "name": "Kefla",
     "image": "https://static.wikia.nocookie.net/dragonball/images/2/2e/SS2_Kefla.jpg/revision/latest/scale-to-width-down/985?cb=20171119001818",
@@ -368,42 +288,18 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "2 Decillion",
+    "powerlevel": "25 Nonillion",
+    "name": "Gogeta",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/8/80/Supersmirk.png/revision/latest/scale-to-width-down/985?cb=20240922192911",
+    "form": "Super Saiyan",
+    "info": "Broly Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "9.6 Nonillion",
     "name": "Vegeta",
-    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/08/Dragon-Ball-Super-Super-Hero-Vegeta-Sparring.jpg?q=70&fit=contain&w=750&h=422&dpr=1",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "2 Decillion",
-    "name": "Goku",
-    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/06/Dragon-ball-Super-Hero-Goku-2.jpg?q=50&fit=crop&w=825&dpr=1.5",
-    "form": "Base",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "400 Nonillion",
-    "name": "Goku",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/8/8f/DBS_71_03.png/revision/latest/scale-to-width-down/732?cb=20220714121823",
-    "form": "Base",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "400 Nonillion",
-    "name": "Vegeta",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/d/d2/DBS_85_03.png/revision/latest/scale-to-width-down/985?cb=20231222113249",
-    "form": "Base",
-    "info": "Granolah Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "125 Nonillion",
-    "name": "Vegeta",
-    "image": "https://i.redd.it/h6j4sd0ac4vf1.jpeg",
-    "form": "Base",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/f/fb/DBS_66_06.png/revision/latest/scale-to-width-down/732?cb=20220322141544",
+    "form": "Super Saiyan Blue Evolved",
     "info": "Galactic Patrol Saga",
     "border": "#7982EA"
   },
@@ -432,11 +328,43 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "3 Nonillion",
+    "name": "Gohan",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/0/08/Super_Hero_-_Ultimate_Gohan.png/revision/latest/scale-to-width-down/985?cb=20240527052024",
+    "form": "Ultimate Form",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "3 Nonillion",
+    "name": "Gamma 1",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/1/15/DBS_SH_Gamma_1.png/revision/latest/scale-to-width-down/732?cb=20220817225001",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "3 Nonillion",
+    "name": "Gamma 2",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/e/e2/DBS_SH_Gamma_2_Final_Act.png/revision/latest?cb=20220817225020",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "2.5 Nonillion",
     "name": "Moro",
     "image": "https://pbs.twimg.com/media/GDFOyCaWEAAk0GG.jpg",
     "form": "Restored Form",
     "info": "Galactic Patrol Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "2 Nonillion",
+    "name": "Piccolo",
+    "image": "https://preview.redd.it/name-piccolos-new-form-wrong-answers-only-v0-bx9n0wscf0291.jpg?auto=webp&s=594ffe2cc8d9b86680fec5f69912c1a9809bd563",
+    "form": "Potential Unlocked",
+    "info": "Superhero Movie",
     "border": "#7982EA"
   },
   {
@@ -472,6 +400,30 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "500 Octillion",
+    "name": "Gogeta",
+    "image": "https://preview.redd.it/its-funny-how-it-took-23-years-old-for-us-to-see-base-gogeta-v0-e4umxbv8h3fb1.png?width=1080&crop=smart&auto=webp&s=f97106d14bda4fd725c887e8c544f2aff02d4c15",
+    "form": "Base",
+    "info": "Broly Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "400 Octillion",
+    "name": "Vegeta",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/08/Dragon-Ball-Super-Super-Hero-Vegeta-Sparring.jpg?q=70&fit=contain&w=750&h=422&dpr=1",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "400 Octillion",
+    "name": "Goku",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/06/Dragon-ball-Super-Hero-Goku-2.jpg?q=50&fit=crop&w=825&dpr=1.5",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "400 Octillion",
     "name": "Vegito",
     "image": "https://attackofthefanboy.com/wp-content/uploads/2016/11/vegito-dragon-ball-super.jpg",
@@ -488,11 +440,35 @@
     "border": "#B42B2B"
   },
   {
+    "powerlevel": "300 Octillion",
+    "name": "Goku",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/8/8f/DBS_71_03.png/revision/latest/scale-to-width-down/732?cb=20220714121823",
+    "form": "Base",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "300 Octillion",
+    "name": "Vegeta",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/d/d2/DBS_85_03.png/revision/latest/scale-to-width-down/985?cb=20231222113249",
+    "form": "Base",
+    "info": "Granolah Saga",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "250 Octillion",
     "name": "Goku",
     "image": "https://images.gamebanana.com/img/ss/requests/6711ce0ce4b91.jpg",
     "form": "Base",
     "info": "Galactic Patrol Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "200 Octillion",
+    "name": "Broly",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/2/27/SSBroly1.5.png/revision/latest/scale-to-width-down/985?cb=20181129230243",
+    "form": "Super Saiyan",
+    "info": "Broly Movie",
     "border": "#7982EA"
   },
   {
@@ -632,6 +608,14 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "6 Octillion",
+    "name": "Gohan",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/12/Dragon-Ball-Super-Jump-Festa.jpg",
+    "form": "Base",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "5 Octillion",
     "name": "Kefla",
     "image": "https://static.wikia.nocookie.net/perfect-power-level-list/images/6/69/Kefla_TOP.png/revision/latest/scale-to-width-down/412?cb=20230422164631",
@@ -725,6 +709,14 @@
     "image": "https://static.wikia.nocookie.net/dragonball/images/9/9f/Newbrolybaseform.PNG/revision/latest/scale-to-width-down/732?cb=20180719223243",
     "form": "Base",
     "info": "Broly Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "200 Septillion",
+    "name": "Piccolo",
+    "image": "https://i.ytimg.com/vi/025H4dKedV8/maxresdefault.jpg",
+    "form": "Base",
+    "info": "Superhero Movie",
     "border": "#7982EA"
   },
   {
@@ -934,6 +926,14 @@
     "form": "Full Power Super Saiyan 4",
     "info": "Baby Saga",
     "border": "#B42B2B"
+  },
+  {
+    "powerlevel": "12 Sextillion",
+    "name": "Vegeta",
+    "image": "https://i.redd.it/h6j4sd0ac4vf1.jpeg",
+    "form": "Base",
+    "info": "Galactic Patrol Saga",
+    "border": "#7982EA"
   },
   {
     "powerlevel": "2.5 Sextillion",
@@ -1752,9 +1752,9 @@
     "border": "#ea841b"
   },
   {
-    "powerlevel": "10 Trillion",
+    "powerlevel": "27 Billion",
     "name": "Goku",
-    "image": "https://cdnb.artstation.com/p/assets/images/images/056/736/053/large/jaydeenkujo-figqlx1x0ao-8tt.jpg?1669961928",
+    "image": "",
     "form": "Super Saiyan",
     "info": "Buu Saga",
     "border": "#ea841b"

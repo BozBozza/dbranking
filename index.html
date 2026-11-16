@@ -6,12 +6,21 @@
 </head>
 <body>
 
-<h1 style="text-align:center">Dragon Ball All Power Levels</h1>
+<h1 style="text-align:center">All Dragon Ball Power Levels</h1>
 
-<a href="multipliers/multipliers.html" class="button-link">Multipliers</a>
-<a href="info.html" class="button-link">Info</a>
-<a href="guess.html" class="button-link">Guessing Game</a>
-<a href="comparison.html" class="button-link">Power Level Comparison</a>
+<div id="source-switch" class="filter-mode-switch">
+    <span>Anime</span>
+    <label class="switch">
+        <input type="checkbox" id="source-toggle" autocomplete="off" onchange="switchSource(this.checked)">
+        <span class="slider"></span>
+    </label>
+    <span>Manga</span>
+</div>
+
+<a href="Multipliers/multipliers.html" class="button-link">Multipliers</a>
+<!--<a href="info.html" class="button-link">Info</a>-->
+<!--<a href="guess.html" class="button-link">Guessing Game</a>-->
+<!--<a href="comparison.html" class="button-link">Power Level Comparison</a>-->
 
 <div id="series-filter-menu"></div>
 
@@ -23,15 +32,19 @@
 <script>
     let allCharacters = [];
 
-    async function loadCharacters() {
+    async function loadCharacters(file = 'PowerLevels/anime.json') {
         try {
-            const response = await fetch('powerlevels.json');
+            const response = await fetch(file);
             allCharacters = await response.json();
-            createSeriesFilterMenu();
             applySeriesFilter();
         } catch (error) {
             console.error("Error loading characters:", error);
         }
+    }
+
+    // keeps whichever series are toggled on, just swaps the data underneath
+    function switchSource(manga) {
+        loadCharacters(manga ? 'PowerLevels/manga.json' : 'PowerLevels/anime.json');
     }
 
     const seriesColors = [
@@ -44,7 +57,7 @@
     ];
     const activeSeries = new Set();
     // series toggled on when the page first opens - add or remove names to change the default
-    const DEFAULT_SERIES = ['Dragon Ball Z', 'Dragon Ball Super', 'Dragon Ball GT', 'Original Dragon Ball', 'Dragon Ball Movies', 'Dragon Ball Daima'];
+    const DEFAULT_SERIES = ['Dragon Ball Z', 'Dragon Ball Super'];
 
     function createSeriesFilterMenu() {
         const menu = document.getElementById('series-filter-menu');
@@ -93,7 +106,13 @@
         `).join('');
     }
 
-    loadCharacters();
+    // which data the page opens on - set to 'anime' or 'manga'
+    const DEFAULT_SOURCE = 'manga';
+
+    createSeriesFilterMenu();
+    const startOnManga = DEFAULT_SOURCE === 'manga';
+    document.getElementById('source-toggle').checked = startOnManga;
+    switchSource(startOnManga);
 </script>
 </body>
 </html>

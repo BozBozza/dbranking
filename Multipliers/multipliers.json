@@ -48,7 +48,7 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "500 Billion x",
+    "powerlevel": "3 Trillion x",
     "name": "Beast Form",
     "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/07/beast-gohan-serious-featured.jpg",
     "form": "Gohan",
@@ -72,6 +72,14 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "200 Million x",
+    "name": "Orange Form",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Orange_Piccolo_%28manga%29.png/revision/latest/scale-to-width/360?cb=20240705003005",
+    "form": "Piccolo",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "100 Million x",
     "name": "Super Saiyan Berserk",
     "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2019/12/Kales-Power-Levels.jpg?q=50&fit=crop&w=825&dpr=1.5",
@@ -85,14 +93,6 @@
     "image": "https://static.wikia.nocookie.net/dragonball/images/2/2f/Super_Saiyan_Blue_Kaio-ken_%28manga%29.png/revision/latest/scale-to-width-down/1040?cb=20230314212834",
     "form": "Goku",
     "info": "Resurrection F Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "15 Million x",
-    "name": "Orange Form",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Orange_Piccolo_%28manga%29.png/revision/latest/scale-to-width/360?cb=20240705003005",
-    "form": "Piccolo",
-    "info": "Superhero Movie",
     "border": "#7982EA"
   },
   {
@@ -160,6 +160,14 @@
     "border": "#98B17B"
   },
   {
+    "powerlevel": "10,000x",
+    "name": "Potential Unlocked",
+    "image": "https://i.redd.it/whos-ultimate-potential-unleashed-form-do-you-like-more-v0-ld8g139g96ic1.jpg?width=1920&format=pjpg&auto=webp&s=0670a9be75cee01f1a499c4d023f4639655580b6",
+    "form": "Piccolo",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "8,000x",
     "name": "Super Saiyan 4",
     "image": "https://static.wikia.nocookie.net/ultradragonball/images/d/d0/Goku_ssj4_gt-opening.jpg/revision/latest?cb=20110617224210",
@@ -168,16 +176,7 @@
     "border": "#B42B2B"
   },
   {
-    "powerlevel": "5,000x",
-    "name": "Potential Unlocked",
-    "image": "https://i.redd.it/whos-ultimate-potential-unleashed-form-do-you-like-more-v0-ld8g139g96ic1.jpg?width=1920&format=pjpg&auto=webp&s=0670a9be75cee01f1a499c4d023f4639655580b6",
-    "form": "Piccolo",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
     "powerlevel": "4,000x",
-    "powerlevelColor": "red",
     "name": "Golden Great Ape",
     "image": "https://static.wikia.nocookie.net/dragonball/images/b/b9/Golden_Great_Ape.jpg/revision/latest?cb=20240630143211",
     "form": "Goku",
