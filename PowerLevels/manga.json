@@ -1,6 +1,78 @@
 [
   {
-    "powerlevel": "1 Sextillion",
+    "powerlevel": "1 Decillion",
+    "name": "Vegito",
+    "image": "https://i.pinimg.com/1200x/23/84/4b/23844b06d17d1f43f0cc9548b26de537.jpg",
+    "form": "Super Saiyan Blue",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "330 Septillion",
+    "name": "Vegito",
+    "image": "https://i.pinimg.com/736x/01/f0/e7/01f0e76553186014377eab5334980333.jpg",
+    "form": "Base",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "10 Septillion",
+    "name": "Kale",
+    "image": "https://i.pinimg.com/736x/b2/30/ab/b230ab632389537f8c73ddc6e06ae5ab.jpg",
+    "form": "Base",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "3 Septillion",
+    "name": "Hit",
+    "image": "https://i.pinimg.com/1200x/c4/67/b3/c467b32f0e94319803b1129f71b874b7.jpg",
+    "form": "Base",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "3 Septillion",
+    "name": "Vegeta",
+    "image": "https://i.pinimg.com/1200x/bd/02/e9/bd02e9b36e393353d398a6e312a34158.jpg",
+    "form": "Super Saiyan Blue",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "3 Septillion",
+    "name": "Goku",
+    "image": "https://i.pinimg.com/1200x/33/7c/dd/337cdd8ebaf5a4f505f9524b10bb9f83.jpg",
+    "form": "Super Saiyan Blue",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "2.2 Septillion",
+    "name": "Fused Zamasu",
+    "image": "https://i.pinimg.com/1200x/70/95/09/70950964b16ee22daa1701f5dc8877e5.jpg",
+    "form": "Base",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "2 Septillion",
+    "name": "Goku",
+    "image": "https://i.pinimg.com/736x/e4/42/10/e44210bda2a015f1743700cb33f68c86.jpg",
+    "form": "Super Saiyan Blue",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "1.3 Septillion",
+    "name": "Vegeta",
+    "image": "https://i.pinimg.com/1200x/28/bd/51/28bd51f5a133ab2ef8c5b1ddd47dec16.jpg",
+    "form": "Super Saiyan Blue",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "25 Sextillion",
     "name": "Vegeta",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcAOPYN2T06dPNP5mnH9bIyVVDRKHt_QlVJQDBLWq6iNt85V34Z__GRq6i&s=10",
     "form": "Super Saiyan God",
@@ -8,7 +80,7 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "960 Quintillion",
+    "powerlevel": "22 Sextillion",
     "name": "Goku Black",
     "image": "https://i.pinimg.com/236x/0d/4b/4a/0d4b4a09abda06307184a4cec0b430c7.jpg",
     "form": "Super Saiyan Rose",
@@ -16,7 +88,7 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "300 Quadrillion",
+    "powerlevel": "350 Quadrillion",
     "name": "Goku Black",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQspADunD10c_UXOiGLZlkpfo8PH_rUnaCZtj9RPEhYeGhfhsiXD-V1Aq4&s=10",
     "form": "Super Saiyan 2",
@@ -24,73 +96,121 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "288 Quadrillion",
+    "powerlevel": "320 Quadrillion",
     "name": "Vegeta",
-    "image": "",
+    "image": "https://i.pinimg.com/1200x/65/12/20/651220b8a92336ef65291eac65783c51.jpg",
     "form": "Super Saiyan Blue",
     "info": "Future Trunks Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "48 Quadrillion",
+    "powerlevel": "64 Quadrillion",
     "name": "Goku",
-    "image": "https://external-preview.redd.it/dragon-ball-super-chapter-13-goku-vs-hit-v0-tYl77EDb1foEFmIjMcx_KZfgMcAzHHCf6MXEoTca2qc.jpeg?auto=webp&s=73fa631568848644a258912fc80bd345bdc19ba4",
+    "image": "https://i.pinimg.com/736x/4e/ea/c0/4eeac06deceddb569b51d190dd445fe0.jpg",
     "form": "Super Saiyan Blue",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "40 Quadrillion",
+    "powerlevel": "60 Quadrillion",
     "name": "Hit",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnjV2o45oelt8o4IqeQUpbc1xUwmq1qp47ekU8cF6S8EMKfcidu29Zntjp&s=10",
+    "image": "https://i.pinimg.com/1200x/fe/38/4d/fe384df473a372be7e6c2cef9b080b2a.jpg",
     "form": "Base",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "800 Trillion",
-    "name": "Goku Black",
-    "image": "",
-    "form": "Super Saiyan 2",
-    "info": "Future Trunks Saga",
+    "powerlevel": "2.5 Quadrillion",
+    "name": "Vegito",
+    "image": "https://i.pinimg.com/736x/32/29/37/32293702e00ddfdbbedc15280c7f286b.jpg",
+    "form": "Super Saiyan",
+    "info": "Fusion Saga",
     "border": "#7982EA"
   },
   {
     "powerlevel": "512 Trillion",
     "name": "Goku",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTocpxfxWkeJZBpy2b1IaM7jU06Js7BW07yxaCDXaL9pd-jr7Cb-vy02GY&s=10",
+    "image": "https://i.pinimg.com/1200x/d1/ba/16/d1ba16c1e7260877fa66a441b26c2493.jpg",
     "form": "Super Saiyan God",
     "info": "Battle of Gods Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "9 Trillion",
+    "powerlevel": "60 Trillion",
+    "name": "Buu",
+    "image": "https://i.pinimg.com/736x/79/90/fc/7990fc16af037288afc1e2ef5b97a0bb.jpg",
+    "form": "Gohan Absorbed",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "49 Trillion",
     "name": "Vegeta",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/2b/18/11/2b1811af0555ef845e44e8b56e6e04ed.jpg",
+    "form": "Base",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "35 Trillion",
+    "name": "Buu",
+    "image": "https://i.pinimg.com/736x/a5/3d/e7/a53de7aaef1a25e12b5140ddcb88447a.jpg",
+    "form": "Gotenks Absorbed",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "25 Trillion",
+    "name": "Gohan",
+    "image": "https://i.pinimg.com/736x/30/72/01/307201e710a4ee30de130e093273a182.jpg",
+    "form": "Ultimate Form",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "14 Trillion",
+    "name": "Gotenks",
+    "image": "https://i.pinimg.com/736x/35/25/c9/3525c9a2dae81c5fe2b5a0da56c43fb0.jpg",
+    "form": "Super Saiyan 3",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "11 Trillion",
+    "name": "Buu",
+    "image": "https://i.pinimg.com/736x/b7/0f/2b/b70f2bf426586329bc7b9c1d7155dc63.jpg",
+    "form": "Fat Buu Absorbed",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "10 Trillion",
+    "name": "Vegeta",
+    "image": "https://i.pinimg.com/1200x/13/5f/ef/135fef3931eb74795ad14d818133b908.jpg",
+    "form": "Super Saiyan 2",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "10 Trillion",
+    "name": "Goku Black",
+    "image": "https://i.pinimg.com/736x/83/76/fe/8376fe290bba693fab8302ee7916c9ca.jpg",
     "form": "Super Saiyan 2",
     "info": "Future Trunks Saga",
     "border": "#7982EA"
   },
   {
     "powerlevel": "8 Trillion",
-    "name": "Goku Black",
-    "image": "",
-    "form": "Base",
-    "info": "Future Trunks Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "6 Trillion",
     "name": "Future Trunks",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/77/36/b4/7736b453839f9a0a523bb70085a4e9f7.jpg",
     "form": "Super Saiyan 2",
     "info": "Future Trunks Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "3.2 Trillion",
+    "powerlevel": "8 Trillion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/97/cb/1e/97cb1e177adaa0518ea25d51054c6aee.jpg",
     "form": "Super Saiyan 3",
     "info": "Future Trunks Saga",
     "border": "#7982EA"
@@ -98,31 +218,47 @@
   {
     "powerlevel": "3.2 Trillion",
     "name": "Goku",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT22wOfBNffI32dD_FzAcM9eE5SH-emDDx_i-fvCuQDUGQS6dHL_wyp2XI&s=10",
+    "image": "https://i.pinimg.com/736x/70/e6/2a/70e62a79893efd300e12ef3186b6f4a8.jpg",
     "form": "Super Saiyan 3",
     "info": "Battle of Gods Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "750 Billion",
+    "powerlevel": "2 Trillion",
+    "name": "Buu",
+    "image": "https://i.pinimg.com/736x/68/97/f5/6897f57b1db3e014acc4ca039849fc3b.jpg",
+    "form": "Grand Supreme Kai Absorbed",
+    "info": "Fusion Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "1.5 Trillion",
+    "name": "Frieza",
+    "image": "https://i.pinimg.com/1200x/44/fd/e0/44fde01300d7006ca33c67d333272aec.jpg",
+    "form": "Base",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "1 Trillion",
     "name": "Vegeta",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/41/67/c0/4167c06b6b064b4044e614a20febfbbb.jpg",
     "form": "Super Saiyan",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "750 Billion",
+    "powerlevel": "1 Trillion",
     "name": "Cabba",
-    "image": "",
+    "image": "https://i.pinimg.com/1200x/ca/a4/5c/caa45c7b17b54307f0d99ea711cd7b63.jpg",
     "form": "Super Saiyan",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
   },
   {
-    "powerlevel": "750 Billion",
+    "powerlevel": "1 Trillion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/81/ac/ea/81aceaed40ab094d460c7ae6d0534611.jpg",
     "form": "Super Saiyan",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
@@ -130,7 +266,7 @@
   {
     "powerlevel": "731 Billion",
     "name": "Frost",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/56/c3/ac/56c3acbdc09a0825c0f1819e7feb8cb2.jpg",
     "form": "Final Form",
     "info": "Universe 6 Tournament Saga",
     "border": "#7982EA"
@@ -138,7 +274,7 @@
   {
     "powerlevel": "400 Billion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/75/72/aa/7572aa9112da9541329aed54d7336c7f.jpg",
     "form": "Super Saiyan",
     "info": "Battle of Gods Saga",
     "border": "#7982EA"
@@ -154,7 +290,7 @@
   {
     "powerlevel": "400 Billion",
     "name": "Goku",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/0/07/SSJ3_Goku_%28manga%29.jpg/revision/latest/scale-to-width-down/250?cb=20260816224230",
+    "image": "https://i.pinimg.com/736x/b7/81/c1/b781c16b6ba50dc8d915d2818d6c155f.jpg",
     "form": "Super Saiyan 3",
     "info": "Buu Saga",
     "border": "#ea841b"
@@ -162,15 +298,23 @@
   {
     "powerlevel": "105 Billion",
     "name": "Vegeta",
-    "image": "https://i.redd.it/au8mnwpl7qsf1.jpg",
+    "image": "https://i.pinimg.com/1200x/11/64/48/116448bbb7fb945e4007142adaf496af.jpg",
     "form": "Majin Super Saiyan 2 Form",
     "info": "Buu Saga",
     "border": "#ea841b"
   },
   {
     "powerlevel": "100 Billion",
+    "name": "Goku Black",
+    "image": "https://i.pinimg.com/1200x/dc/d7/dd/dcd7ddfb2ee43e4a7492056c84a0e869.jpg",
+    "form": "Base",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "100 Billion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/d5/55/89/d555893aec7faa88c9fe087002f83250.jpg",
     "form": "Super Saiyan 2",
     "info": "Buu Saga",
     "border": "#ea841b"
@@ -178,7 +322,7 @@
   {
     "powerlevel": "72 Billion",
     "name": "Gohan",
-    "image": "https://i.pinimg.com/originals/e4/e3/20/e4e3204b75bf7477a5369423aff5592a.png",
+    "image": "https://i.pinimg.com/1200x/d8/eb/17/d8eb174364e481dc8b5cb512e6a861d4.jpg",
     "form": "Super Saiyan 2",
     "info": "Cell Games Saga",
     "border": "#ea841b"
@@ -186,7 +330,7 @@
   {
     "powerlevel": "66 Billion",
     "name": "Gohan",
-    "image": "https://i.redd.it/6oj48webmsob1.png",
+    "image": "https://i.pinimg.com/1200x/ec/b9/17/ecb9171e7ea55ab65937e59aa648a50b.jpg",
     "form": "Super Saiyan 2",
     "info": "Buu Saga",
     "border": "#ea841b"
@@ -194,7 +338,7 @@
   {
     "powerlevel": "64 Billion",
     "name": "Dabura",
-    "image": "https://en.dragon-ball-official.com/dragonball/jp/news/2021/12/waza6_1.jpg?_=1794453120",
+    "image": "https://i.pinimg.com/736x/3a/b7/7b/3ab77bdc179cfd94c1decaa6e30bad02.jpg",
     "form": "Majin Form",
     "info": "Buu Saga",
     "border": "#ea841b"
@@ -202,7 +346,7 @@
   {
     "powerlevel": "64 Billion",
     "name": "Cell",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BqdZqRz52SuuZJpKOkGTJ4AV5Y95tfzD0Vd5qYotQ0WZ9TYjMZ68QII&s=10",
+    "image": "https://i.pinimg.com/1200x/42/d0/4f/42d04f2f69a521409b7afcb48e7dc0d8.jpg",
     "form": "Super Perfect Form",
     "info": "Cell Games Saga",
     "border": "#ea841b"
@@ -210,7 +354,7 @@
   {
     "powerlevel": "50 Billion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/3c/1a/27/3c1a270e060f1406ebbae25377b9edc6.jpg",
     "form": "Super Saiyan",
     "info": "Buu Saga",
     "border": "#ea841b"
@@ -218,7 +362,7 @@
   {
     "powerlevel": "32 Billion",
     "name": "Cell",
-    "image": "https://en.dragon-ball-official.com/dragonball/jp/news/2022/07/chara63_4.jpg?_=1794394080",
+    "image": "https://i.pinimg.com/736x/7d/23/b9/7d23b9123855ae8ccfaf0350390b4bde.jpg",
     "form": "Perfect Form",
     "info": "Cell Games Saga",
     "border": "#ea841b"
@@ -226,7 +370,7 @@
   {
     "powerlevel": "27 Billion",
     "name": "Goku",
-    "image": "",
+    "image": "https://i.pinimg.com/736x/45/97/9b/45979bf7da966fcca96bf18807a84aa8.jpg",
     "form": "Super Saiyan",
     "info": "Cell Games Saga",
     "border": "#ea841b"
@@ -240,38 +384,6 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "15 Billion",
-    "name": "Vegeta",
-    "image": "",
-    "form": "Base",
-    "info": "Universe 6 Tournament Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "15 Billion",
-    "name": "Cabba",
-    "image": "",
-    "form": "Base",
-    "info": "Universe 6 Tournament Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "15 Billion",
-    "name": "Goku",
-    "image": "",
-    "form": "Base",
-    "info": "Universe 6 Tournament Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "8 Billion",
-    "name": "Goku",
-    "image": "",
-    "form": "Base",
-    "info": "Battle of Gods Saga",
-    "border": "#7982EA"
-  },
-  {
     "powerlevel": "4.3 Billion",
     "name": "Frost",
     "image": "https://static.wikia.nocookie.net/dragonball/images/7/7f/5f5d40b2e09f68e254f1dd2c6aebb091.png/revision/latest/scale-to-width-down/250?cb=20151226220717",
@@ -282,9 +394,25 @@
   {
     "powerlevel": "512 Million",
     "name": "Yakon",
-    "image": "",
+    "image": "https://i.pinimg.com/236x/dd/d7/17/ddd71704bc4ac572f1c62586cb8be34d.jpg",
     "form": "Majin Form",
     "info": "Buu Saga",
+    "border": "#ea841b"
+  },
+  {
+    "powerlevel": "350 Million",
+    "name": "Trunks",
+    "image": "https://i.pinimg.com/736x/51/bb/1a/51bb1a22a56f89199471e5b09cba7c2e.jpg",
+    "form": "Super Saiyan",
+    "info": "Fusion Saga",
+    "border": "#ea841b"
+  },
+  {
+    "powerlevel": "350 Million",
+    "name": "Goten",
+    "image": "https://i.pinimg.com/736x/5b/02/e9/5b02e933988775fc14e4aa1cb67ccf99.jpg",
+    "form": "Super Saiyan",
+    "info": "Fusion Saga",
     "border": "#ea841b"
   }
 ]

@@ -1,11 +1,19 @@
 [
   {
-    "powerlevel": "10 Quadrillion x",
-    "name": "Super Saiyan Rage",
-    "image": "https://preview.redd.it/trunks-super-saiyan-rage-is-good-people-aplaud-when-gohan-v0-qfv4vz1fkqjb1.jpg?width=6912&format=pjpg&auto=webp&s=f00d390f9c4c46f6dc1708f046315a1555c6ed59",
-    "form": "Future Trunks",
-    "info": "Future Trunks Saga",
-    "border": "#7982EA"
+    "powerlevel": "A + B 5x",
+    "name": "Potara Fusion",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/07/Goku-and-Vegeta-Potara.jpg?q=50&fit=crop&w=825&dpr=1.5",
+    "form": "Vegito",
+    "info": "Fusion Saga",
+    "border": "#ea841b"
+  },
+  {
+    "powerlevel": "2A or 2B 5x",
+    "name": "Metamoran Fusion",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/5/58/238-20-1-.jpg/revision/latest?cb=20120408160317",
+    "form": "Gotenks",
+    "info": "Fusion Saga",
+    "border": "#ea841b"
   },
   {
     "powerlevel": "300 Trillion x",
@@ -48,35 +56,11 @@
     "border": "#7982EA"
   },
   {
-    "powerlevel": "3 Trillion x",
-    "name": "Beast Form",
-    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/07/beast-gohan-serious-featured.jpg",
-    "form": "Gohan",
-    "info": "Superhero Movie",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "8.5 Billion x",
-    "name": "Golden Form",
-    "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/04/Dragon-Ball-Super-Golden-Frieza.jpg",
-    "form": "Frieza",
-    "info": "Resurrection F Saga",
-    "border": "#7982EA"
-  },
-  {
     "powerlevel": "800 Million x",
     "name": "Super Saiyan Blue Evolved",
     "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/08/super-saiyan-blue-evolution.jpg?q=49&fit=contain&w=3840&h=1920&dpr=2",
     "form": "Vegeta",
     "info": "Tournament of Power Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "200 Million x",
-    "name": "Orange Form",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Orange_Piccolo_%28manga%29.png/revision/latest/scale-to-width/360?cb=20240705003005",
-    "form": "Piccolo",
-    "info": "Superhero Movie",
     "border": "#7982EA"
   },
   {
@@ -88,11 +72,51 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "100 Million x",
+    "name": "Corrupted Form",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/6/6a/Light_of_Justice_power.png/revision/latest/scale-to-width-down/985?cb=20170815121651",
+    "form": "Fused Zamasu",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "80 Million x",
+    "name": "Beast Form",
+    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/07/beast-gohan-serious-featured.jpg",
+    "form": "Gohan",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "50 Million x",
+    "name": "Orange Form",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Orange_Piccolo_%28manga%29.png/revision/latest/scale-to-width/360?cb=20240705003005",
+    "form": "Piccolo",
+    "info": "Superhero Movie",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "50 Million x",
+    "name": "Golden Form",
+    "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/04/Dragon-Ball-Super-Golden-Frieza.jpg",
+    "form": "Frieza",
+    "info": "Resurrection F Saga",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "40 Million x",
     "name": "Super Saiyan Blue",
     "image": "https://static.wikia.nocookie.net/dragonball/images/2/2f/Super_Saiyan_Blue_Kaio-ken_%28manga%29.png/revision/latest/scale-to-width-down/1040?cb=20230314212834",
     "form": "Goku",
     "info": "Resurrection F Saga",
+    "border": "#7982EA"
+  },
+  {
+    "powerlevel": "30 Million x",
+    "name": "Super Saiyan Rage",
+    "image": "https://preview.redd.it/trunks-super-saiyan-rage-is-good-people-aplaud-when-gohan-v0-qfv4vz1fkqjb1.jpg?width=6912&format=pjpg&auto=webp&s=f00d390f9c4c46f6dc1708f046315a1555c6ed59",
+    "form": "Future Trunks",
+    "info": "Future Trunks Saga",
     "border": "#7982EA"
   },
   {
@@ -110,14 +134,6 @@
     "form": "Goku",
     "info": "Shadow Dragon Saga",
     "border": "#B42B2B"
-  },
-  {
-    "powerlevel": "2.5 Million x",
-    "name": "Corrupted Form",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/6/6a/Light_of_Justice_power.png/revision/latest/scale-to-width-down/985?cb=20170815121651",
-    "form": "Fused Zamasu",
-    "info": "Future Trunks Saga",
-    "border": "#7982EA"
   },
   {
     "powerlevel": "2 Million x",
@@ -160,7 +176,7 @@
     "border": "#98B17B"
   },
   {
-    "powerlevel": "10,000x",
+    "powerlevel": "15,000x",
     "name": "Potential Unlocked",
     "image": "https://i.redd.it/whos-ultimate-potential-unleashed-form-do-you-like-more-v0-ld8g139g96ic1.jpg?width=1920&format=pjpg&auto=webp&s=0670a9be75cee01f1a499c4d023f4639655580b6",
     "form": "Piccolo",
@@ -248,6 +264,14 @@
     "border": "#ea841b"
   },
   {
+    "powerlevel": "133x",
+    "name": "Ikari Form",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/3/38/Sala-Baker-Deadpool2-Firefist4.png/revision/latest?cb=20190118024010",
+    "form": "Broly",
+    "info": "Broly Movie",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "113x",
     "name": "Final Form 50%",
     "image": "https://preview.redd.it/was-frieza-born-in-his-100-final-form-or-his-regular-final-v0-dkikikmgwcuc1.jpg?width=540&format=pjpg&auto=webp&s=b95856f4e18ad3a758a63305107c739aa9c242ee",
@@ -265,7 +289,6 @@
   },
   {
     "powerlevel": "100x",
-    "powerlevelColor": "red",
     "name": "Super Saiyan Grade 2",
     "image": "https://static.wikia.nocookie.net/dragonball/images/d/df/Super_Saiyan_Second_Grade_Vegeta_%28Full_Color_Manga%29.png/revision/latest?cb=20190613162932",
     "form": "Vegeta",
@@ -297,6 +320,14 @@
     "border": "#7982EA"
   },
   {
+    "powerlevel": "60x",
+    "name": "Super Saiyan Rose",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/b/b8/Super_Saiyan_Rose.png/revision/latest?cb=20190211104411",
+    "form": "Goku Black",
+    "info": "Future Trunks Saga",
+    "border": "#7982EA"
+  },
+  {
     "powerlevel": "50x",
     "name": "Fifth Form",
     "image": "https://static.wikia.nocookie.net/dragonball/images/2/20/Cooler%27s_Revenge_-_Cooler_surprised_by_Goku%27s_retaliation_against_his_Supernova_Cooler.jpg/revision/latest/scale-to-width-down/985?cb=20240227045547",
@@ -321,14 +352,6 @@
     "border": "#ea841b"
   },
   {
-    "powerlevel": "50x",
-    "name": "Super Saiyan Rose",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/b/b8/Super_Saiyan_Rose.png/revision/latest?cb=20190211104411",
-    "form": "Goku Black",
-    "info": "Future Trunks Saga",
-    "border": "#7982EA"
-  },
-  {
     "powerlevel": "40x",
     "name": "Tree of Might Fruit Boost",
     "image": "https://static.wikia.nocookie.net/ultradragonball/images/c/c9/Dbz_movie3_1193.webp/revision/latest?cb=20231103124256",
@@ -337,7 +360,7 @@
     "border": "#98B17B"
   },
   {
-    "powerlevel": "33x",
+    "powerlevel": "32.5x",
     "name": "Super Light Speed Mode",
     "image": "https://static.wikia.nocookie.net/dragonball/images/e/eb/Super_Maximum_Light_Speed_Justice_Kick.png/revision/latest?cb=20210629225310",
     "form": "Dyspo",
@@ -369,19 +392,11 @@
     "border": "#98B17B"
   },
   {
-    "powerlevel": "21x",
+    "powerlevel": "21.4x",
     "name": "Destroyer Form",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDbpOwssBtUmlB0Ns9GX4oaBMebFehETxEHkuPawrEDlY3TuFq8DvEQgw&s=10",
     "form": "Toppo",
     "info": "Tournament of Power Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "10x",
-    "name": "Ikari Form",
-    "image": "https://static.wikia.nocookie.net/dragonball/images/3/38/Sala-Baker-Deadpool2-Firefist4.png/revision/latest?cb=20190118024010",
-    "form": "Broly",
-    "info": "Broly Movie",
     "border": "#7982EA"
   },
   {
@@ -458,19 +473,19 @@
   },
   {
     "powerlevel": "4x",
-    "name": "Super Full Power",
-    "image": "https://preview.redd.it/full-power-jiren-legends-limited-fan-concept-kit-v0-z2n3cfi4pom71.jpg?width=1080&crop=smart&auto=webp&s=c2f5b39ab600e8104b9c9a37cfee3a4784a0f344",
-    "form": "Jiren",
-    "info": "Tournament of Power Saga",
-    "border": "#7982EA"
-  },
-  {
-    "powerlevel": "4x",
     "name": "Giant Form",
     "image": "https://static.wikia.nocookie.net/dragonball/images/6/66/SuperGarlikJr1.png/revision/latest?cb=20210520205143",
     "form": "Garlic Jr",
     "info": "Dead Zone",
     "border": "#98B17B"
+  },
+  {
+    "powerlevel": "4x",
+    "name": "Super Full Power",
+    "image": "https://preview.redd.it/full-power-jiren-legends-limited-fan-concept-kit-v0-z2n3cfi4pom71.jpg?width=1080&crop=smart&auto=webp&s=c2f5b39ab600e8104b9c9a37cfee3a4784a0f344",
+    "form": "Jiren",
+    "info": "Tournament of Power Saga",
+    "border": "#7982EA"
   },
   {
     "powerlevel": "3.77x",

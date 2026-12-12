@@ -13,6 +13,15 @@
 <div id="character-container"></div>
 
 <script>
+    // "30 Trillion x" -> big "30" with "Trillion x" underneath.
+    // Anything that doesn't start with a number (like "A + B 5x") stays whole.
+    function stackedPowerLevel(text) {
+        const match = text.match(/^([\d.,]+)\s+(.+)$/);
+        const num = match ? match[1] : text;
+        const unit = match ? match[2] : '&nbsp;';
+        return `<span class="pl-num">${num}</span><span class="pl-unit">${unit}</span>`;
+    }
+
     async function loadCharacters() {
         try {
             // Fetch the JSON file
@@ -23,9 +32,9 @@
 
             // Map the data into HTML strings
             container.innerHTML = characters.map(char => `
-                    <div class="character-card" style="border:3px solid ${char.border};">
-                    <span class="powerlevel" style="color:${char.powerlevelColor || 'inherit'};">${char.powerlevel}</span>
-                        <img src="${char.image}" style="border:3px solid ${char.border};">
+                    <div class="character-card" style="--series:${char.border};">
+                    <span class="powerlevel" style="color:${char.powerlevelColor || 'inherit'};">${stackedPowerLevel(char.powerlevel)}</span>
+                        <img src="${char.image}">
                         <h2>${char.name}</h2>
                         <p>${char.form}</p>
                         <p>${char.info}</p>

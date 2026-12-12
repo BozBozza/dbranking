@@ -1,0 +1,121 @@
+[
+  {
+    "powerlevel": "1,350",
+    "name": "Goku",
+    "image": "https://comicvine.gamespot.com/a/uploads/scale_super/11138/111386707/7003752-1184962903-maxre.jpg",
+    "form": "Great Ape",
+    "info": "Tournament Saga"
+  },
+  {
+    "powerlevel": "417",
+    "name": "Master Roshi",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/2/23/Moon-Destroying_Kamehameha.png/revision/latest?cb=20250121025015",
+    "form": "Max Power",
+    "info": "Tournament Saga"
+  },
+  {
+    "powerlevel": "260",
+    "name": "King Piccolo",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/3/3b/King_Piccolo_Episode_112.png/revision/latest?cb=20241214222649",
+    "form": "Base",
+    "info": "King Piccolo Saga"
+  },
+  {
+    "powerlevel": "260",
+    "name": "Goku",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/f/fd/Goku_confronts_King_Piccolo_again.png/revision/latest/scale-to-width-down/985?cb=20250116011021",
+    "form": "Base",
+    "info": "King Piccolo Saga"
+  },
+  {
+    "powerlevel": "200",
+    "name": "King Piccolo",
+    "image": "https://hoganreviews.co.uk/wp-content/uploads/2022/02/dragon-ball-demon-king-piccolo-arc-1-4.jpg",
+    "form": "Weakened Form",
+    "info": "King Piccolo Saga"
+  },
+  {
+    "powerlevel": "180",
+    "name": "Tien",
+    "image": "https://static.wikia.nocookie.net/perfect-power-level-list/images/8/8b/Tien_Saga.png/revision/latest?cb=20230520022622",
+    "form": "Base",
+    "info": "Tien Shinhan Saga"
+  },
+  {
+    "powerlevel": "180",
+    "name": "Goku",
+    "image": "https://external-preview.redd.it/goku-vs-tien-22nd-world-martial-arts-tournament-final-v0-dm5ybzI4aXhnYzFnMVLQ0MK_YaF6rY36nAxrTk_dY5zHmJJJog79M8n8wo1v.png?width=640&crop=smart&format=pjpg&auto=webp&s=8d3f3e121e46a0f1557000394c14fec8e041607c",
+    "form": "Base",
+    "info": "Tien Shinhan Saga"
+  },
+  {
+    "powerlevel": "168",
+    "name": "Goku",
+    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/goku-versus-commander-black-3.png?q=70&fit=contain&w=750&h=422&dpr=1",
+    "form": "Base",
+    "info": "Red Ribbon Army Saga"
+  },
+  {
+    "powerlevel": "155",
+    "name": "Taopaipai",
+    "image": "https://static.wikia.nocookie.net/dragonuniverse/images/6/62/Taopaipai_flying.png/revision/latest?cb=20171203031439",
+    "form": "Base",
+    "info": "Red Ribbon Army Saga"
+  },
+  {
+    "powerlevel": "140",
+    "name": "Goku",
+    "image": "https://preview.redd.it/making-a-rr-army-saga-campaign-concept-and-i-made-a-kit-for-v0-sxvi7pgz04bc1.jpg?width=640&format=pjpg&auto=webp&s=93cbb2df43ae079d1b1d9c68330cb0dda772a97d",
+    "form": "Base",
+    "info": "Red Ribbon Army Saga"
+  },
+  {
+    "powerlevel": "139",
+    "name": "Master Roshi",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/9/97/Jackie_prepares_his_next_move_against_Goku.png/revision/latest/scale-to-width-down/250?cb=20250121021103",
+    "form": "Base",
+    "info": "Tournament Saga"
+  },
+  {
+    "powerlevel": "135",
+    "name": "Goku",
+    "image": "https://m.media-amazon.com/images/M/MV5BYjc2ZTZmZTktYmQyMy00N2JmLWIzZjktMzg2OTdiZjMwNjgxXkEyXkFqcGc@._V1_.jpg",
+    "form": "Base",
+    "info": "Tournament Saga"
+  },
+  {
+    "powerlevel": "125",
+    "name": "Master Roshi",
+    "image": "https://practicaltyping.com/wp-content/uploads/2020/09/roshi.png",
+    "form": "Base",
+    "info": "Emperor Pilaf Saga"
+  },
+  {
+    "powerlevel": "120",
+    "name": "Master Shen",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/b/b6/ShenDB85.png/revision/latest/scale-to-width-down/1200?cb=20241221155551",
+    "form": "Base",
+    "info": "Tien Shinhan Saga"
+  },
+  {
+    "powerlevel": "120",
+    "name": "General Blue",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/5/5a/General_Blue_DB_Ep_48_001.png/revision/latest/scale-to-width/360?cb=20241005211129",
+    "form": "Base",
+    "info": "Red Ribbon Army Saga"
+  },
+  {
+    "powerlevel": "100",
+    "name": "Goku",
+    "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/12/great-ape-goku-about-to-eat-bulma.jpg?q=49&fit=crop&w=825&dpr=2",
+    "form": "Great Ape",
+    "info": "Emperor Pilaf Saga"
+  },
+  {
+    "powerlevel": "10",
+    "name": "Goku",
+    "image": "https://i.redd.it/ekr3d36s2hs31.png",
+    "form": "Base",
+    "info": "Emperor Pilaf Saga"
+  }
+]

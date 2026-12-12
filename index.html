@@ -32,29 +32,130 @@
 <script>
     let allCharacters = [];
 
-    async function loadCharacters(file = 'PowerLevels/anime.json') {
+    async function loadJson(file) {
+        const response = await fetch(file);
+        if (!response.ok) throw new Error(`${file}: ${response.status}`);
+        return response.json();
+    }
+
+    // each series has its own file, and its cards take that series' border colour
+    async function loadAnime() {
+        const lists = await Promise.all(seriesColors.map(async series => {
+            const characters = await loadJson(series.file);
+            const positions = mergePositions(characters);
+            return characters.map((char, i) => ({
+                ...char, border: series.color, series: series.name, position: positions[i]
+            }));
+        }));
+        return lists.flat().sort(compareCharacters);
+    }
+
+    function loadManga() {
+        return loadJson('PowerLevels/manga.json');
+    }
+
+    // counts loads, so a slow one can't overwrite the source switched to after it
+    let latestLoad = 0;
+
+    // keeps whichever series are toggled on, just swaps the data underneath
+    async function switchSource(manga) {
+        const thisLoad = ++latestLoad;
         try {
-            const response = await fetch(file);
-            allCharacters = await response.json();
+            const characters = await (manga ? loadManga() : loadAnime());
+            if (thisLoad !== latestLoad) return;
+            allCharacters = characters;
             applySeriesFilter();
         } catch (error) {
             console.error("Error loading characters:", error);
         }
     }
 
-    // keeps whichever series are toggled on, just swaps the data underneath
-    function switchSource(manga) {
-        loadCharacters(manga ? 'PowerLevels/manga.json' : 'PowerLevels/anime.json');
+    const seriesColors = [
+        { name: 'Dragon Ball GT', color: '#8a0303', file: 'PowerLevels/anime/dragon-ball-gt.json' },
+        { name: 'Dragon Ball Super', color: '#7982EA', file: 'PowerLevels/anime/dragon-ball-super.json' },
+        { name: 'Dragon Ball Daima', color: '#9E64E0', file: 'PowerLevels/anime/dragon-ball-daima.json' },
+        { name: 'Dragon Ball Movies', color: '#98B17B', file: 'PowerLevels/anime/dragon-ball-movies.json' },
+        { name: 'Dragon Ball Z', color: '#ea841b', file: 'PowerLevels/anime/dragon-ball-z.json' },
+        { name: 'Original Dragon Ball', color: '#C6C485', file: 'PowerLevels/anime/original-dragon-ball.json' },
+    ];
+
+    // which series is listed first when two cards have the same power level
+    const TIE_ORDER = [
+        'Dragon Ball GT',
+        'Dragon Ball Super',
+        'Dragon Ball Daima',
+        'Dragon Ball Movies',
+        'Dragon Ball Z',
+        'Original Dragon Ball',
+    ];
+
+    // power level suffixes -> power of ten
+    const SCALES = {
+        thousand: 3,
+        million: 6,
+        billion: 9,
+        trillion: 12,
+        quadrillion: 15,
+        quintillion: 18,
+        sextillion: 21,
+        septillion: 24,
+        octillion: 27,
+        nonillion: 30,
+        decillion: 33,
+        undecillion: 36,
+        duodecillion: 39,
+        tredecillion: 42,
+        quattuordecillion: 45,
+        quindecillion: 48,
+        sexdecillion: 51,
+        septendecillion: 54,
+        octodecillion: 57,
+        novemdecillion: 60,
+        vigintillion: 63,
+    };
+
+    // "7.5 Trillion" / "760,000" -> a number we can compare
+    function powerValue(text) {
+        const [amount, suffix = ''] = text.trim().split(/\s+/);
+        return Number(`${amount.replace(/,/g, '')}e${SCALES[suffix.toLowerCase()] || 0}`);
     }
 
-    const seriesColors = [
-        { name: 'Dragon Ball GT', color: '#B42B2B' },
-        { name: 'Dragon Ball Super', color: '#7982EA' },
-        { name: 'Dragon Ball Daima', color: '#9E64E0' },
-        { name: 'Dragon Ball Movies', color: '#98B17B' },
-        { name: 'Dragon Ball Z', color: '#ea841b' },
-        { name: 'Original Dragon Ball', color: '#C6C485' },
-    ];
+    // the power each card in a file is merged at. this is its own power level, unless it is
+    // out of order in the file - then it uses the same one as the card before it, so it stays where it was put
+    function mergePositions(characters) {
+        const values = characters.map(char => powerValue(char.powerlevel));
+
+        // find the longest list of cards already in order (strongest first), any others are out of order
+        const length = [];
+        const previous = [];
+        let last = -1;
+        values.forEach((value, i) => {
+            length[i] = 1;
+            previous[i] = -1;
+            for (let j = 0; j < i; j++) {
+                if (values[j] >= value && length[j] + 1 > length[i]) {
+                    length[i] = length[j] + 1;
+                    previous[i] = j;
+                }
+            }
+            if (last === -1 || length[i] > length[last]) last = i;
+        });
+        const inOrder = new Set();
+        for (let i = last; i !== -1; i = previous[i]) inOrder.add(i);
+
+        let position = values[Math.min(...inOrder)];
+        return values.map((value, i) => {
+            if (inOrder.has(i)) position = value;
+            return position;
+        });
+    }
+
+    // strongest first. cards from the same file always stay in that file's order
+    function compareCharacters(a, b) {
+        return b.position - a.position
+            ||TIE_ORDER.indexOf(a.series) - TIE_ORDER.indexOf(b.series);
+    }
+
     const activeSeries = new Set();
     // series toggled on when the page first opens - add or remove names to change the default
     const DEFAULT_SERIES = ['Dragon Ball Z', 'Dragon Ball Super'];
@@ -92,13 +193,22 @@
         renderDisplay(filtered);
     }
 
+    // "8 Quattuordecillion" -> big "8" with "Quattuordecillion" underneath.
+    // Anything that doesn't start with a number (like "???") stays whole.
+    function stackedPowerLevel(text) {
+        const match = text.match(/^([\d.,]+)\s+(.+)$/);
+        const num = match ? match[1] : text;
+        const unit = match ? match[2] : '&nbsp;';
+        return `<span class="pl-num">${num}</span><span class="pl-unit">${unit}</span>`;
+    }
+
     function renderDisplay(dataToShow) {
         const container = document.getElementById('character-container');
 
         container.innerHTML = dataToShow.map(char => `
-            <div class="character-card" style="border:3px solid ${char.border};">
-                <span class="powerlevel" style="color:${char.powerlevelColor || 'inherit'};">${char.powerlevel}</span>
-                <img src="${char.image}" style="border:3px solid ${char.border};">
+            <div class="character-card" style="--series:${char.border};">
+                <span class="powerlevel" style="color:${char.powerlevelColor || 'inherit'};">${stackedPowerLevel(char.powerlevel)}</span>
+                <img src="${char.image}">
                 <h2>${char.name}</h2>
                 <p>${char.form}</p>
                 <p>${char.info}</p>
@@ -107,7 +217,7 @@
     }
 
     // which data the page opens on - set to 'anime' or 'manga'
-    const DEFAULT_SOURCE = 'manga';
+    const DEFAULT_SOURCE = 'anime';
 
     createSeriesFilterMenu();
     const startOnManga = DEFAULT_SOURCE === 'manga';
